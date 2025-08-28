@@ -1,0 +1,15 @@
+# Ignorar archivos de Visual Studio
+.vs/
+*.user
+*.suo
+
+# Archivos de compilación
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Archivos temporales
+*.vsidx

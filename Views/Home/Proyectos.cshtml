@@ -1,0 +1,11 @@
+﻿@model IEnumerable<Proyecto>
+
+    @{
+        ViewData["Title"] = "Proyectos";
+    }
+<div class=" conteiner">
+     <hi>Mis Proyectos</hi>
+     <p>Aqui encontraras todos los proyectos en los que he trabajado</p>
+</div>
+
+<partial name="_ListadoProyectos" model="Model" />
